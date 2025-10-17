@@ -1,0 +1,29 @@
+:root{
+    --maincolor1:#fb8e29;
+    --maincolor2:#ffeac1;
+    --maincolor3:#f9f8fb;
+    --maincolor4: #e0dee5;
+}
+body{
+    /*background: var(--maincolor2);*/
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.bg-back1{
+    background-color: var(--maincolor3);
+}
+.bg-back2{
+    background-color: var(--maincolor3);
+    filter: brightness(0.95);
+}
+.link-hover{
+    border-bottom: 2px solid transparent;
+    transition: border-bottom-color 0.3s;
+}
+.link-hover:hover{
+    color: var(--maincolor1) !important;
+    border-bottom-color: var(--maincolor1);
+
+}
+
